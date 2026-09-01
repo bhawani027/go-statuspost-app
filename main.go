@@ -36,6 +36,6 @@ func main() {
 	r := gin.Default()
 	routes.RegisterRoute(r, postService)
 
-	// Run server
+	// server
 	r.Run(":8000")
 }
